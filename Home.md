@@ -49,21 +49,21 @@ request 기본객체
 GET: 요청 URL에 파라미터(쿼리 문자열 query string)를 붙여서 전송한다. (default)
 	이름1=값1&이름2=값2&…&이름n=값n			( & ampersand )
 	URL의 쿼리 문자열로 전송되기 때문에, 폼을 사용하지 않아도 파라미터 전송 가능
-	웹 브라우저, 웹 서버, 웹 컨테이너에 따라 전송할 수 있는 파라미터 값의 길이에 제한 있을 수 있다.
+	웹 브라우저, 웹 서버, 웹 컨테이너에 따라 전송할 수 있는 파라미터 값의 길이에 제한 있을 수 있다. <br>
 
 POST: 데이터 영역을 이용해서 파라미터를 전송한다.
-	전송할 수 있는 파라미터의 길이에 제한이 없다.
+	전송할 수 있는 파라미터의 길이에 제한이 없다. <br>
 
 response 기본객체 – 응답 정보에 헤더 정보를 추가, 리다이렉트 하기
 웹 브라우저에 헤더 정보 전송하기
-addDateHeader(String name, long date): name 헤더에 date를 추가한다.
-addHeader(String name, String value): name 헤더에 value를 값으로 추가한다.
-addIntHeader(String name, int value): name 헤더에 정수 값 value를 추가한다.
+addDateHeader(String name, long date): name 헤더에 date를 추가한다. <br>
+addHeader(String name, String value): name 헤더에 value를 값으로 추가한다. <br>
+addIntHeader(String name, int value): name 헤더에 정수 값 value를 추가한다. <br>
 
-setDateHeader(String name, long date): name 헤더의 밧을 date로 지정한다.
-setHeader(String name, String value): name 헤더의 값을 value로 지정한다.
-setIntHeader(String name, int value): name 헤더의 값을 정수 값 value로 지정한다.
-containsHeader(String name): 이름이 name인 헤더를 포함하고 있는지 여부를 나타낸다.
+setDateHeader(String name, long date): name 헤더의 밧을 date로 지정한다. <br>
+setHeader(String name, String value): name 헤더의 값을 value로 지정한다. <br>
+setIntHeader(String name, int value): name 헤더의 값을 정수 값 value로 지정한다. <br>
+containsHeader(String name): 이름이 name인 헤더를 포함하고 있는지 여부를 나타낸다. <br>
 
 웹 브라우저 캐시 제어를 위한 응답 헤더 입력
 웹 브라우저가 서버가 생성한 결과를 출력하지 않고 캐시에 저장된 데이터를 출력하는 경우는?

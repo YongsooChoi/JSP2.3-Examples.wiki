@@ -2,8 +2,8 @@ Welcome to the JSP2.3-Examples wiki!
 
 
 설정 부분: JSP 페이지에 대한 설정 정보
-* JSP 페이지가 생성하는 문서의 타입(종류)
- <%@ page contentType="text/html; charset=UTF-8" %>
+* JSP 페이지가 생성하는 문서의 타입(종류) <br>
+ <%@ page contentType="text/html; charset=UTF-8" %> <br>
  <%@ page … %> : page directive
 * JSP 페이지에서 사용할 커스텀 태그
 * JSP 페이지에서 사용할 자바 클래스 지정
@@ -11,10 +11,10 @@ Welcome to the JSP2.3-Examples wiki!
 생성 부분: HTML 코드 및 JSP 스크립트
 
 ### JSP 페이지의 구성요소
-JSP 페이지에 대한 정보를 지정
-웹 브라우저가 전송한 데이터를 읽어오는 기능
-JSP 페이지에서 사용할 데이터를 생성하는 실행 코드
-웹 브라우저에 문서 데이터를 전송해주는 기능
+JSP 페이지에 대한 정보를 지정 <br>
+웹 브라우저가 전송한 데이터를 읽어오는 기능 <br>
+JSP 페이지에서 사용할 데이터를 생성하는 실행 코드 <br>
+웹 브라우저에 문서 데이터를 전송해주는 기능 <br>
 
 JSP가 제공하는 것
 -	디렉티브(Directive): JSP 페이지에 대한 설정 정보를 지정
@@ -22,13 +22,13 @@ JSP가 제공하는 것
 <%@ page contentType="text/html; charset=UTF-8" %>
 page: JSP 페이지에 대한 정보 지정. 문서의 타입, 출력 버퍼의 크기, 에러 페이지 등
 taglib: JSP 페이지에서 사용할 태그 라이브러리를 지정한다.
-include: JSP 페이지의 특정 영역에 다른 문서를 포함시킨다.
+include: JSP 페이지의 특정 영역에 다른 문서를 포함시킨다. <br>
 -	스크립트 요소: JSP 문서의 내용을 동적으로 생성하기 위해 사용, 
 스크립트릿(Scriptlet): 자바 코드를 실행
 표현식(Expression): 값을 출력
-선언부(Declaration): 자바 메서드(함수)를 만든다.
+선언부(Declaration): 자바 메서드(함수)를 만든다. <br>
 -	표현 언어(Expression Language): 스크립트 코드보다 코드를 간결하게 한다
-${ expression;값을 생성하는 코드 }
+${ expression;값을 생성하는 코드 } <br>
 -	기본 객체(Implicit Object): 웹 앱 프로그래밍을 하는 데 필요한 기능을 제공
 Ex) request, response, session, application, page 등
 (요청 파라미터 읽어오기, 응답 결과 전송하기, 세션 처리하기, 웹 앱 정보 읽어오기 등)
